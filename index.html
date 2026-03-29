@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaceSecure Attendance Pro | Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <i class="fa-solid fa-face-viewfinder gradient-text"></i>
+                <h2>Face<span class="gradient-text">Secure</span></h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-border-all"></i> Dashboard</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-camera-retro"></i> Live Attendance</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-users-viewfinder"></i> Directory</a>
+                <a href="#" class="nav-item warning"><i class="fa-solid fa-shield-halved"></i> Fraud Alerts <span class="badge">3</span></a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            </nav>
+            <div class="user-profile">
+                <img src="https://i.pravatar.cc/150?img=11" alt="Admin" class="avatar">
+                <div class="user-info">
+                    <h4>Admin User</h4>
+                    <p>Security Officer</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <div>
+                    <h1 class="page-title">Live Attendance & Emotion AI</h1>
+                    <p class="subtitle">System Status: <span class="status healthy"><i class="fa-solid fa-circle-check"></i> Java Backend Connected</span></p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-outline"><i class="fa-solid fa-download"></i> Export Report</button>
+                    <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> Enroll Student</button>
+                </div>
+            </header>
+
+            <div class="grid-layout">
+                <!-- Camera Feed & AI Analysis -->
+                <div class="card glass-panel camera-card col-span-2">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-video"></i> Live Verification Stream</h3>
+                        <div class="live-indicator">
+                            <span class="dot pulse"></span> LIVE
+                        </div>
+                    </div>
+                    <div class="camera-container">
+                        <!-- Simulated Camera View -->
+                        <div class="video-feed" id="videoFeed">
+                            <div class="scan-line"></div>
+                            <div class="face-box">
+                                <div class="corner top-left"></div>
+                                <div class="corner top-right"></div>
+                                <div class="corner bottom-left"></div>
+                                <div class="corner bottom-right"></div>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Camera Feed" class="feed-img">
+                            
+                            <!-- Overlay AI Data -->
+                            <div class="ai-overlay">
+                                <div class="ai-stat success"><i class="fa-solid fa-fingerprint"></i> Match: 98% (Emma W.)</div>
+                                <div class="ai-stat neutral"><i class="fa-solid fa-face-smile"></i> Emotion: Happy</div>
+                                <div class="ai-stat success"><i class="fa-solid fa-shield-check"></i> Liveness: Passed</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="camera-controls">
+                        <button class="btn btn-sm" id="captureBtn"><i class="fa-solid fa-camera"></i> Force Capture</button>
+                        <button class="btn btn-sm btn-outline"><i class="fa-solid fa-rotate"></i> Switch Camera</button>
+                    </div>
+                </div>
+
+                <!-- Recent Scans / Analytics side -->
+                <div class="card glass-panel col-span-1">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-bolt"></i> Recent Activity</h3>
+                        <button class="btn-icon"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    </div>
+                    <div class="activity-feed">
+                        <div class="activity-item success">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="User" class="avatar-small">
+                            <div class="activity-details">
+                                <h4>Emma Watson</h4>
+                                <p>Verified • <span class="emotion-tag happy">Happy</span></p>
+                            </div>
+                            <span class="time">Just now</span>
+                        </div>
+                        <div class="activity-item success">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="User" class="avatar-small">
+                            <div class="activity-details">
+                                <h4>James Chen</h4>
+                                <p>Verified • <span class="emotion-tag neutral">Neutral</span></p>
+                            </div>
+                            <span class="time">2 min ago</span>
+                        </div>
+                        <div class="activity-item danger">
+                            <div class="avatar-small icon-avatar"><i class="fa-solid fa-user-secret"></i></div>
+                            <div class="activity-details">
+                                <h4>UNKNOWN / PROXY</h4>
+                                <p>Liveness Failed. Alert Sent.</p>
+                            </div>
+                            <span class="time">15 min ago</span>
+                        </div>
+                        <div class="activity-item success">
+                            <img src="https://i.pravatar.cc/150?img=47" alt="User" class="avatar-small">
+                            <div class="activity-details">
+                                <h4>Sarah Miller</h4>
+                                <p>Verified • <span class="emotion-tag stressed">Stressed</span></p>
+                            </div>
+                            <span class="time">1 hr ago</span>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <button class="btn btn-full btn-outline">View All Logs</button>
+                    </div>
+                </div>
+
+                <!-- System Stats -->
+                <div class="card glass-panel col-span-3 stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="stat-info">
+                            <p>Total Processed Today</p>
+                            <h3>1,248</h3>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-icon warning"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <div class="stat-info">
+                            <p>Proxies/Anomalies Detected</p>
+                            <h3>12</h3>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-icon success"><i class="fa-solid fa-face-smile-beam"></i></div>
+                        <div class="stat-info">
+                            <p>Avg. Emotion State</p>
+                            <h3>Positive (68%)</h3>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-icon primary"><i class="fa-solid fa-stopwatch"></i></div>
+                        <div class="stat-info">
+                            <p>Avg Match Time</p>
+                            <h3>0.8s</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Java Backend Setup Simulation / Explanation Modal (Mock) -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

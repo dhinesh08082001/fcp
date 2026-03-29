@@ -1,0 +1,11 @@
+node_modules/
+target/
+.idea/
+*.class
+*.jar
+*.war
+.classpath
+.project
+.settings/
+backend/target/
+.env
